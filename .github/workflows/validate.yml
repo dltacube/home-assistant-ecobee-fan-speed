@@ -12,6 +12,9 @@ jobs:
       - uses: hacs/action@main
         with:
           category: integration
+          # This is a private/custom HACS repository, not a submission to the
+          # default HACS catalog, so catalog topics and brand art are optional.
+          ignore: brands topics
 
   hassfest:
     runs-on: ubuntu-latest
