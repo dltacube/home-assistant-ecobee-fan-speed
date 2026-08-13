@@ -1,19 +1,19 @@
 {
   "domain": "ecobee",
   "name": "Ecobee Fan Speed",
-  "version": "0.1.0",
   "codeowners": ["@dltacube"],
   "config_flow": true,
   "documentation": "https://github.com/dltacube/home-assistant-ecobee-fan-speed",
-  "issue_tracker": "https://github.com/dltacube/home-assistant-ecobee-fan-speed/issues",
   "homekit": {
     "models": ["EB", "ecobee*"]
   },
   "integration_type": "hub",
   "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/dltacube/home-assistant-ecobee-fan-speed/issues",
   "loggers": ["custom_components.ecobee._vendor.pyecobee"],
   "requirements": [],
   "single_config_entry": true,
+  "version": "0.1.0",
   "zeroconf": [
     {
       "type": "_ecobee._tcp.local."
